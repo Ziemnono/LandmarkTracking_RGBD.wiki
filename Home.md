@@ -4,7 +4,7 @@
 
 The LandmarkTracking_RGBD repository is a software library built to track facial landmarks across a series of images taken with an RGBD camera. The library is written primarily in [Python](https://www.python.org/downloads/), and features machine learning and landmark detection packages from [dlib](https://github.com/davisking/dlib) and [OpenCV](https://github.com/opencv/opencv).
 
-For more information, please see the [README](README.md).
+For more information, please see the [README](https://github.com/Ziemnono/LandmarkTracking_RGBD/blob/main/README.md).
 
 <h2>Development Links</h2>
 
